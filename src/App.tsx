@@ -403,6 +403,9 @@ export default function App() {
           />
         </section>
 
+        {/* High-Converting Amazon.es Product Strip (optimal placement right after Audit Results) */}
+        <AffiliateResources t={t.affiliate} />
+
         {/* Local Saved Audits (localStorage + JSON Import/Export + Print) */}
         <SavedAuditsPanel
           audit={audit}
@@ -418,9 +421,6 @@ export default function App() {
 
         {/* Media.net Ad Slot 1: Between Auditor/Saved Audits and Editorial SEO */}
         <AdSlot slotId="medianet-mid-workspace" placement="mid-workspace" t={t.ads} />
-
-        {/* Contextual Security & Backup Affiliate Recommendations */}
-        <AffiliateResources t={t.affiliate} />
 
         {/* SEO Editorial Guide + Interactive FAQ + Transparency Notice */}
         <FaqSection t={t.editorial} />

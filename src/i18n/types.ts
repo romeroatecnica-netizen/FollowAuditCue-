@@ -9,11 +9,12 @@ export interface TranslationEditorialSection {
 }
 
 export interface TranslationAffiliateItem {
+  id: 'earbuds' | 'powerbank' | 'ringlight' | 'ssd';
   category: string;
   title: string;
   description: string;
+  pricePrefix: string;
   ctaLabel: string;
-  url: string;
 }
 
 export interface Translations {
