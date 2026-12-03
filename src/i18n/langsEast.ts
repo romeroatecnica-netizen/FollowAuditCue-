@@ -151,10 +151,6 @@ export const ar: Translations = {
       remove: 'حذف',
     },
   },
-  ads: {
-    slotLabel: 'إعلان',
-    sponsoredNote: 'مساحة إعلانية محجوزة (Media.net)',
-  },
   affiliate: {
     title: 'منتجات تقنية الأكثر مبيعاً على Amazon.es',
     subtitle: 'ملحقات عملية للهاتف، الشحن السريع، والنسخ الاحتياطي المحلي للأرشيفات.',
@@ -392,10 +388,6 @@ export const hi: Translations = {
       note: 'नोट',
       remove: 'हटाएँ',
     },
-  },
-  ads: {
-    slotLabel: 'विज्ञापन',
-    sponsoredNote: 'आरक्षित विज्ञापन स्थान (Media.net)',
   },
   affiliate: {
     title: 'Amazon.es पर लोकप्रिय टेक और क्रिएटर उत्पाद',
@@ -635,10 +627,6 @@ export const ru: Translations = {
       remove: 'Удалить',
     },
   },
-  ads: {
-    slotLabel: 'Реклама',
-    sponsoredNote: 'Зарезервированный рекламный блок (Media.net)',
-  },
   affiliate: {
     title: 'Популярная электроника и аксессуары на Amazon.es',
     subtitle: 'Востребованные товары для смартфона, съёмки и локального хранения данных.',
@@ -877,10 +865,6 @@ export const zh: Translations = {
       remove: '删除',
     },
   },
-  ads: {
-    slotLabel: '广告',
-    sponsoredNote: '预留广告位 (Media.net)',
-  },
   affiliate: {
     title: 'Amazon.es 热销数码与创作者好物推荐',
     subtitle: '适用于手机续航、日常通勤、短视频拍摄与本地备份的高口碑装备。',
@@ -1118,10 +1102,6 @@ export const ja: Translations = {
       note: 'メモ',
       remove: '削除',
     },
-  },
-  ads: {
-    slotLabel: '広告',
-    sponsoredNote: '予約済み広告スペース (Media.net)',
   },
   affiliate: {
     title: 'Amazon.es で人気の定番ガジェット・撮影アイテム',

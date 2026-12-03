@@ -143,10 +143,6 @@ export interface Translations {
       remove: string;
     };
   };
-  ads: {
-    slotLabel: string;
-    sponsoredNote: string;
-  };
   affiliate: {
     title: string;
     subtitle: string;

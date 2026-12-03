@@ -152,10 +152,6 @@ export const en: Translations = {
       remove: 'Remove',
     },
   },
-  ads: {
-    slotLabel: 'Advertisement',
-    sponsoredNote: 'Reserved ad container (Media.net)',
-  },
   affiliate: {
     title: 'Popular Tech & Creator Gear on Amazon.es',
     subtitle: 'Top-rated daily essentials for mobile creators, fast charging, and local archive backups.',
@@ -220,6 +216,13 @@ export const en: Translations = {
         paragraphs: [
           'Not Following Back lists accounts present in your Following list that do not appear in your Followers list. This includes brands, celebrities, creators who haven’t followed back, and occasionally recently deactivated accounts.',
           'Mutuals are accounts where both sides follow each other. Reviewing both lists alongside your follow-back percentage helps you clean up inactive follows thoughtfully without relying on invasive automation.',
+        ],
+      },
+      {
+        title: 'Practical example: auditing a creator or personal account safely',
+        paragraphs: [
+          'Suppose you follow 640 accounts and have 520 followers. After dropping your Meta .ZIP into FollowAuditCue, the summary strip might show 185 accounts under Not Following Back and 455 Mutuals (a 71.1% follow-back rate). Of those 185 accounts, many will be official media outlets, brands, or creators you intentionally follow for inspiration.',
+          'Using the instant @username search and CSV export, you can separate intentional follows from inactive or one-sided accounts, copy handles one by one, and review them manually inside Instagram at your own pace—without risking automated unfollow penalties.',
         ],
       },
       {
@@ -424,10 +427,6 @@ export const es: Translations = {
       remove: 'Quitar',
     },
   },
-  ads: {
-    slotLabel: 'Publicidad',
-    sponsoredNote: 'Espacio publicitario reservado (Media.net)',
-  },
   affiliate: {
     title: 'Top ventas recomendados en Amazon.es',
     subtitle: 'Accesorios de alta demanda para móvil, creación de contenido y copias de seguridad locales.',
@@ -492,6 +491,13 @@ export const es: Translations = {
         paragraphs: [
           'En "No me siguen" aparecen las cuentas que tú sigues pero que no figuran en tu lista de seguidores actual. Ten en cuenta que cuentas desactivadas temporalmente también pueden aparecer ahí.',
           'En "Mutuos" verás las cuentas donde el seguimiento es recíproco, permitiéndote revisar tu comunidad de forma ordenada.',
+        ],
+      },
+      {
+        title: 'Ejemplo práctico: cómo revisar una cuenta paso a paso',
+        paragraphs: [
+          'Imagina que sigues a 640 cuentas y tienes 520 seguidores. Al cargar tu archivo .ZIP en FollowAuditCue, el resumen mostrará 185 cuentas en «No me siguen» y 455 «Mutuos» (un 71,1 % de reciprocidad). Muchas de esas 185 cuentas serán medios, marcas o creadores que sigues por interés aunque no te sigan de vuelta.',
+          'Gracias al buscador instantáneo por @usuario y a la exportación en CSV o JSON, puedes distinguir las cuentas que quieres conservar de las que prefieres dejar de seguir manualmente desde la app oficial, sin usar bots ni poner en riesgo tu perfil.',
         ],
       },
       {
@@ -689,10 +695,6 @@ export const fr: Translations = {
       note: 'Note',
       remove: 'Supprimer',
     },
-  },
-  ads: {
-    slotLabel: 'Publicité',
-    sponsoredNote: 'Emplacement publicitaire réservé (Media.net)',
   },
   affiliate: {
     title: 'Meilleures ventes tech & créateurs sur Amazon.es',
@@ -935,10 +937,6 @@ export const de: Translations = {
       remove: 'Entfernen',
     },
   },
-  ads: {
-    slotLabel: 'Anzeige',
-    sponsoredNote: 'Reservierter Werbebereich (Media.net)',
-  },
   affiliate: {
     title: 'Gefragte Tech- & Creator-Bestseller auf Amazon.es',
     subtitle: 'Bewährtes Zubehör für Smartphone, Schnellladen und lokale Daten-Backups.',
@@ -1178,10 +1176,6 @@ export const pt: Translations = {
       note: 'Nota',
       remove: 'Remover',
     },
-  },
-  ads: {
-    slotLabel: 'Publicidade',
-    sponsoredNote: 'Espaço publicitário reservado (Media.net)',
   },
   affiliate: {
     title: 'Mais vendidos recomendados na Amazon.es',

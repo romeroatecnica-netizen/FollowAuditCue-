@@ -5,23 +5,40 @@ import {
   getCanonicalUrlForLang,
   type LangCode,
 } from '@/src/constants/seo';
+import type {TrustPageId} from '@/src/i18n/legal';
 import type {Translations} from '@/src/i18n/types';
 
-export function syncHeadSeo(lang: LangCode, t: Translations): void {
+function buildCanonicalUrl(lang: LangCode, page: TrustPageId | null): string {
+  const params = new URLSearchParams();
+  if (page) params.set('page', page);
+  if (lang !== 'en') params.set('lang', lang);
+  const qs = params.toString();
+  return qs ? `${CANONICAL_ORIGIN}/?${qs}` : `${CANONICAL_ORIGIN}/`;
+}
+
+export function syncHeadSeo(
+  lang: LangCode,
+  t: Translations,
+  activePage: TrustPageId | null = null,
+  pageTitleOverride?: string,
+): void {
   if (typeof document === 'undefined') return;
 
   const meta = LANG_META[lang];
-  const canonicalUrl = getCanonicalUrlForLang(lang);
+  const canonicalUrl = buildCanonicalUrl(lang, activePage);
+  const resolvedTitle = pageTitleOverride
+    ? `${pageTitleOverride} — FollowAuditCue`
+    : t.seo.title;
 
   document.documentElement.lang = meta.code;
   document.documentElement.dir = meta.dir;
-  document.title = t.seo.title;
+  document.title = resolvedTitle;
 
   setMetaTag('name', 'description', t.seo.description);
-  setMetaTag('property', 'og:title', t.seo.title);
+  setMetaTag('property', 'og:title', resolvedTitle);
   setMetaTag('property', 'og:description', t.seo.description);
   setMetaTag('property', 'og:url', canonicalUrl);
-  setMetaTag('name', 'twitter:title', t.seo.title);
+  setMetaTag('name', 'twitter:title', resolvedTitle);
   setMetaTag('name', 'twitter:description', t.seo.description);
 
   // Sync canonical link
@@ -35,7 +52,7 @@ export function syncHeadSeo(lang: LangCode, t: Translations): void {
 
   // Sync hreflang alternates using strictly CANONICAL_ORIGIN
   for (const code of SUPPORTED_LANGS) {
-    const href = getCanonicalUrlForLang(code);
+    const href = buildCanonicalUrl(code, activePage);
     let link = document.querySelector<HTMLLinkElement>(
       `link[rel="alternate"][hreflang="${code}"]`,
     );
@@ -57,7 +74,7 @@ export function syncHeadSeo(lang: LangCode, t: Translations): void {
     xDefault.hreflang = 'x-default';
     document.head.appendChild(xDefault);
   }
-  xDefault.href = `${CANONICAL_ORIGIN}/`;
+  xDefault.href = activePage ? `${CANONICAL_ORIGIN}/?page=${activePage}` : `${CANONICAL_ORIGIN}/`;
 
   // Sync JSON-LD (WebApplication + HowTo + FAQPage)
   const jsonLdPayload = {
@@ -66,7 +83,7 @@ export function syncHeadSeo(lang: LangCode, t: Translations): void {
       {
         '@type': 'WebApplication',
         name: 'FollowAuditCue',
-        url: canonicalUrl,
+        url: getCanonicalUrlForLang(lang),
         applicationCategory: 'UtilitiesApplication',
         operatingSystem: 'All',
         inLanguage: lang,
